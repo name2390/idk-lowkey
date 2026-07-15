@@ -4,11 +4,11 @@
   <body>
 
     <h1>Welcome to my OS</h1>
-    <h2>Introduction</h2>
-  <p style="color:navajowhite">Hello world!</p>
-  <img src="./avocado.jpg" />
-  <a href="https://google.com/">search</a>
-
+    <h2>This is my OS</h2>
+   <p style="color:navajowhite">Do you like avocados?</p>
+   <img style="width: 64px; height: 64px" src="./avocado.jpg" />
+  <p> This is Google -> <a href="https://google.com/">search</a> </p>
+    <p> <strong> What is up? </strong></p>
   </body>
 
 </html>
